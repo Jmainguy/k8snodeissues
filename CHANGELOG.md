@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.7](https://github.com/Jmainguy/k8snodeissues/compare/v1.0.6...v1.0.7) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** use shared Go workflows v2.1.2 ([f8d7703](https://github.com/Jmainguy/k8snodeissues/commit/f8d7703eb1d5d078cc95c7a51282175a3be87e7e))
+
 ## [1.0.6](https://github.com/Jmainguy/k8snodeissues/compare/v1.0.5...v1.0.6) (2026-12-07)
 
 
