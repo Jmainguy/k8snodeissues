@@ -5,7 +5,7 @@ go 1.27.0
 require (
 	github.com/sirupsen/logrus v1.10.2
 	k8s.io/apimachinery v0.37.3
-	k8s.io/client-go v0.37.3
+	k8s.io/client-go v11.0.0+incompatible
 )
 
 require (
