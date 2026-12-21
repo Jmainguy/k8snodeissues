@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.8](https://github.com/Jmainguy/k8snodeissues/compare/v1.0.7...v1.0.8) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** refresh dependencies and release workflows ([6ab1c61](https://github.com/Jmainguy/k8snodeissues/commit/6ab1c61a0001b195a6abfa0b434c28c8f985099f))
+
 ## [1.0.7](https://github.com/Jmainguy/k8snodeissues/compare/v1.0.6...v1.0.7) (2026-12-07)
 
 
